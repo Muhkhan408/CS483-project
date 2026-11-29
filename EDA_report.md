@@ -23,7 +23,7 @@ I loaded the GeoJSON file using Spark and separated its `features` array into ro
 
 **How complicated are the geographic shapes?**
 
-![Number of polygon parts](assets/taxi_zones_polygon_parts.png)
+![Number of polygon parts](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_polygon_parts.png)
 
 Most features contain one polygon part, but the largest has **33 parts**.
 
@@ -44,7 +44,7 @@ I checked for missing or empty names, valid numeric IDs, valid polygon types, an
 
 **Databricks execution DAG**
 
-![Pawan Spark execution DAG](assets/pawan_dag.jpg)
+![Pawan Spark execution DAG](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/pawan_dag.jpg)
 
 This graph shows Spark working with the GeoJSON features and joining them to the list of repeated IDs to inspect those records.
 
