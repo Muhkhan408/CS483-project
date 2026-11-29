@@ -20,7 +20,7 @@ I used Spark to explore our full taxi dataset before modeling. I checked fares, 
 
 **Fare distribution**
 
-![Taxi fare distribution](assets/taxi_fare_histogram.png)
+![Taxi fare distribution](https://github.com/Muhkhan408/CS483-project/blob/omaisAhmed/taxi_fare_histogram.png)
 
 Most trips have lower fares, but a smaller number have much higher fares. We used Spark to count the fare groups and plotted the smaller summary using Matplotlib.
 
@@ -40,7 +40,7 @@ We checked minimum, maximum, and standard deviation for fare, passenger count, a
 
 **Databricks execution DAG**
 
-![Omais Spark execution DAG](assets/omais_dag.jpg)
+![Omais Spark execution DAG](https://github.com/Muhkhan408/CS483-project/blob/omaisAhmed/omais_dag.jpg)
 
 This Query Profile graph shows Spark scanning and aggregating the large taxi dataset, including a shuffle step. It is evidence of work executed in Databricks Serverless.
 
