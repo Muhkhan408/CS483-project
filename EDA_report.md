@@ -19,7 +19,7 @@ I loaded the GeoJSON file using Spark and separated its `features` array into ro
 
 **Taxi zones by borough**
 
-![Taxi zones by borough](assets/taxi_zones_borough.png)
+![Taxi zones by borough](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_borough.png)
 
 **How complicated are the geographic shapes?**
 
