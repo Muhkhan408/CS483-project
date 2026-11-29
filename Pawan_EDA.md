@@ -55,6 +55,3 @@ The GeoJSON data gives our project useful geographic information and a semi-stru
 **GitHub work**
 
 This work belongs in our team's [GitHub repository](https://github.com/Muhkhan408/CS483-project/tree/main). After my notebook and report are pushed on my own branch, I will add the real branch and PR links here.
-
-- My branch: [add actual link]
-- My reviewed pull request: [add actual link]
