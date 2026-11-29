@@ -44,7 +44,7 @@ The IQR method found **15 large-area outliers** and **9 boundary-length outliers
 
 ![Taxi zone counts by borough](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_borough.png)
 
-![GeoJSON polygon parts](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_polygon_parts.pn)
+![GeoJSON polygon parts](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_polygon_parts.png)
 
 **5. Cleaned taxi-weather data — Muhammad**
 
