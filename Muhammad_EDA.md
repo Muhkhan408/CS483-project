@@ -20,7 +20,7 @@ I explored the cleaned taxi data after it was joined with hourly weather. I chec
 
 **Fare distribution after cleaning**
 
-![Final fare distribution](assets/final_fare_histogram.png)
+![Final fare distribution](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/final_fare_histogram.png)
 
 **Outliers and quality checks**
 
@@ -33,7 +33,7 @@ The full repeated-key check found **one repeated key**, consistent with the taxi
 - Dry: **46,750,755 trips**, average fare **$11.34**, median **$8.50**.
 - Wet: **7,282,945 trips**, average fare **$11.16**, median **$8.50**.
 
-![Average fare in wet and dry hours](assets/wet_vs_dry_fares.png)
+![Average fare in wet and dry hours](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/wet_vs_dry_fares.png)
 
 The difference is small. It does not prove that rain causes a fare change, and we still need machine learning to test whether weather helps prediction.
 
@@ -43,7 +43,7 @@ This notebook read the already cleaned and joined Parquet data. It did not overw
 
 **Databricks execution DAG**
 
-![Muhammad Spark execution DAG](assets/muhammad_dag.jpg)
+![Muhammad Spark execution DAG](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/muhammad_dag.jpg)
 
 This graph shows Spark processing roughly 54 million records and grouping fares by wet and dry weather, using parallel aggregation and shuffle operations.
 
