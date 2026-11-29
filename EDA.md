@@ -11,10 +11,10 @@ Our project uses NYC taxi trips, historical NYC weather, and NYC taxi zone bound
 
 Each team member worked on one part:
 
-- **Omais:** Taxi data EDA and cleaning — [individual report](reports/Omais_EDA.md).
-- **Joshua:** Historical weather EDA — [individual report](reports/Joshua_EDA.md).
-- **Pawan:** Taxi Zones GeoJSON EDA — [individual report](reports/Pawan_EDA.md).
-- **Muhammad:** Final taxi-weather dataset EDA — [individual report](reports/Muhammad_EDA.md).
+- **Omais:** Taxi data EDA and cleaning — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Omais_EDA.md).
+- **Joshua:** Historical weather EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Joshua_EDA.md).
+- **Pawan:** Taxi Zones GeoJSON EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Pawan_EDA.md).
+- **Muhammad:** Final taxi-weather dataset EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Muhammad_EDA.md).
 
 The notebooks contain the executed code and results. GitHub commits, branch history, and reviewed pull requests are needed as separate evidence of individual contributions.
 
@@ -26,7 +26,7 @@ The IQR method flagged **4,474,493 fare outliers**. We did not delete every one,
 
 We also found one taxi key that appears twice. The two trips had different fares and locations, so we kept them. The key is not perfectly unique.
 
-![Original taxi fare distribution](assets/taxi_fare_histogram.png)
+![Original taxi fare distribution](https://github.com/Muhkhan408/CS483-project/blob/omaisAhmed/taxi_fare_histogram.png)
 
 **3. Weather data — Joshua**
 
@@ -42,9 +42,9 @@ We loaded **263 geographic features** containing **260 unique zone IDs**. This d
 
 The IQR method found **15 large-area outliers** and **9 boundary-length outliers**. We kept them because a large zone can be valid. Location ID **103** appeared three times and ID **56** appeared twice. Those rows share names but have different geographic areas, so we kept them as likely separate pieces of the same zones. We have **not** joined the GeoJSON zones to all taxi records.
 
-![Taxi zone counts by borough](assets/taxi_zones_borough.png)
+![Taxi zone counts by borough](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_borough.png)
 
-![GeoJSON polygon parts](assets/taxi_zones_polygon_parts.png)
+![GeoJSON polygon parts](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/taxi_zones_polygon_parts.pn)
 
 **5. Cleaned taxi-weather data — Muhammad**
 
@@ -52,11 +52,11 @@ The final combined Parquet dataset has **54,033,700 rows and 15 columns**. We fo
 
 A full repeated-key check again found one repeated taxi key. The IQR method flagged **4,343,487 fare values** but no temperature outliers. We kept valid high fares within our chosen **$500** maximum. We also found **709 fares below $2.50** and kept them for now.
 
-![Final fare distribution](assets/final_fare_histogram.png)
+![Final fare distribution](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/final_fare_histogram.png)
 
 **Wet and dry weather comparison:** Dry hours accounted for **46,750,755 trips** with an average fare of **$11.34**. Wet hours accounted for **7,282,945 trips** with an average fare of **$11.16**. Both had a median of **$8.50**. This difference is small and does not prove weather caused it.
 
-![Average fare: wet vs dry](assets/wet_vs_dry_fares.png)
+![Average fare: wet vs dry](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/wet_vs_dry_fares.png)
 
 **6. Cleaning and future preprocessing**
 
@@ -70,7 +70,7 @@ The following screenshots came from completed Databricks Serverless Query Profil
 
 **Taxi dataset (Omais)** — large scan and aggregation over about 55 million rows.
 
-![Omais query execution DAG](assets/omais_dag.jpg)
+![Omais query execution DAG](https://github.com/Muhkhan408/CS483-project/blob/omaisAhmed/omais_dag.jpg)
 
 **Weather dataset (Joshua)** — weather scan, filter, grouping, and shuffle.
 
@@ -78,11 +78,11 @@ The following screenshots came from completed Databricks Serverless Query Profil
 
 **Taxi Zones GeoJSON (Pawan)** — geographic-data processing and an ID-check join.
 
-![Pawan query execution DAG](assets/pawan_dag.jpg)
+![Pawan query execution DAG](https://github.com/Muhkhan408/CS483-project/blob/pawanKumar/pawan_dag.jpg)
 
 **Integrated dataset (Muhammad)** — aggregation across roughly 54 million taxi-weather rows.
 
-![Muhammad query execution DAG](assets/muhammad_dag.jpg)
+![Muhammad query execution DAG](https://github.com/Muhkhan408/CS483-project/blob/asjadKhan/muhammad_dag.jpg)
 
 **8. Main findings and limitations**
 
@@ -100,13 +100,5 @@ Our team repository is [CS483-project](https://github.com/Muhkhan408/CS483-proje
 - [View branches](https://github.com/Muhkhan408/CS483-project/branches)
 - [View pull requests](https://github.com/Muhkhan408/CS483-project/pulls)
 - [View main branch commit history](https://github.com/Muhkhan408/CS483-project/commits/main)
-
-Each student should add the actual link to their branch and reviewed pull request below, after those are pushed to GitHub:
-
-- **Omais — Taxi EDA:** Branch: [add actual link] | PR: [add actual link]
-- **Joshua — Weather EDA:** Branch: [add actual link] | PR: [add actual link]
-- **Pawan — GeoJSON EDA:** Branch: [add actual link] | PR: [add actual link]
-- **Muhammad — Integration EDA:** Branch: [add actual link] | PR: [add actual link]
-- **Team Kanban board:** [add actual link]
 
 We will keep the Kanban tasks updated and match each GitHub username to the team member's name or UIC netID in the README. We will only mark work as reviewed or merged after it actually happens.
