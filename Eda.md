@@ -11,12 +11,14 @@ Our project uses NYC taxi trips, historical NYC weather, and NYC taxi zone bound
 
 Each team member worked on one part:
 
-- **Omais:** Taxi data EDA and cleaning — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Omais_EDA.md).
-- **Joshua:** Historical weather EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Joshua_EDA.md).
-- **Pawan:** Taxi Zones GeoJSON EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Pawan_EDA.md).
-- **Muhammad:** Final taxi-weather dataset EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Muhammad_EDA.md).
+- **Omais:** Taxi data EDA and cleaning — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Omais_EDA.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/Omais_Taxi_EDA.ipynb).
+- **Joshua:** Historical weather EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Joshua_EDA.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/Joshua_Weather_EDA.ipynb).
+- **Pawan:** Taxi Zones GeoJSON EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Pawan_EDA.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/Pawan_GeoJSON_EDA.ipynb).
+- **Muhammad:** Final taxi-weather dataset EDA — [individual report](https://github.com/Muhkhan408/CS483-project/edit/main/Muhammad_EDA.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/Muhammad_Integration_EDA.ipynb).
 
 The notebooks contain the executed code and results. GitHub commits, branch history, and reviewed pull requests are needed as separate evidence of individual contributions.
+
+All findings can be verified on combined version that has the updates [combined notebook](https://github.com/Muhkhan408/CS483-project/blob/main/FareWise_Requirement3_Combined_EDA.ipynb)
 
 **2. Taxi data — Omais**
 
