@@ -23,7 +23,7 @@ All models were implemented with **`pyspark.ml`**. We assembled numeric features
 
 **Decision Tree Regression** produced the lowest test errors and highest R², explaining approximately 80.4% of the variation in held-out fares. Its RMSE was about 6.7% lower than Linear Regression's.
 
-![Linear Regression predictions versus actual fares](../../R4assets/ml/omais_linear_predictions.png)
+![Linear Regression predictions versus actual fares](R4assets/ml/omais_linear_predictions.png)
 
 *Figure 1. Linear Regression test predictions compared with actual fares.*
 
