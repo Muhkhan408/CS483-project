@@ -27,11 +27,11 @@ All models were implemented with **`pyspark.ml`**. We assembled numeric features
 
 *Figure 1. Linear Regression test predictions compared with actual fares.*
 
-![Decision Tree Regression predictions versus actual fares](../../R4assets/ml/joshua_tree_predictions.png)
+![Decision Tree Regression predictions versus actual fares](R4assets/ml/joshua_tree_predictions.png)
 
 *Figure 2. Decision Tree Regression predictions compared with actual fares.*
 
-![Regression RMSE comparison](../../R4assets/ml/regression_model_rmse_from_spark.png)
+![Regression RMSE comparison](R4assets/ml/regression_model_rmse_from_spark.png)
 
 *Figure 3. Test RMSE for the baseline and three regression models.*
 
@@ -47,25 +47,25 @@ Average training fare rose substantially with **Haversine straight-line distance
 | 10–20 km | 7,957 | $34.44 |
 | 20+ km | 2,316 | $51.56 |
 
-![Fare by distance range](../../R4assets/ml/omais_distance_vs_fare_from_spark.png)
+![Fare by distance range](R4assets/ml/omais_distance_vs_fare_from_spark.png)
 
 *Figure 4. Average fare by distance group, using the Spark training-data summary.*
 
 Average fare also varied by **pickup hour**, from about **$13.61 at midnight** to **$10.28 at 3 p.m.** in the reported examples.
 
-![Fare by pickup hour](../../R4assets/ml/omais_pickup_hour_fare.png)
+![Fare by pickup hour](R4assets/ml/omais_pickup_hour_fare.png)
 
 *Figure 5. Average training fare by pickup hour.*
 
 Fare did not increase consistently with **passenger count**: one passenger averaged **$10.79**, two passengers **$11.22**, five passengers **$10.77**, and six passengers **$11.65**.
 
-![Fare by passenger count](../../R4assets/ml/omais_passengers_vs_fare_from_spark.png)
+![Fare by passenger count](R4assets/ml/omais_passengers_vs_fare_from_spark.png)
 
 *Figure 6. Average training fare by passenger count.*
 
 The regression tree assigned **0.9137** of its total feature-importance score to `distance_km`. Pickup hour and passenger count received much smaller importance values (**0.0023** and **0.0014**, respectively).
 
-![Decision Tree Regression feature importance](../../R4assets/ml/joshua_regression_importance.png)
+![Decision Tree Regression feature importance](R4assets/ml/joshua_regression_importance.png)
 
 *Figure 7. Regression-tree feature importance; importance is not a causal effect.*
 
