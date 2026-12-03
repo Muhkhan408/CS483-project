@@ -4,6 +4,15 @@
 **Team:** Muhammad Khan, Omais Ahmed, Joshua Zacharia, Pawan Kumar  
 **Platform:** Apache Spark (PySpark MLlib) on Databricks Serverless
 
+Each team member worked on one part:
+
+- **Omais:** — [individual report](https://github.com/Muhkhan408/CS483-project/blob/main/R4_02_Omais_Methodology_Regression.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/omaisAhmed/01_Omais_Linear_Lasso_Serverless.ipynb).
+- **Joshua:**  — [individual report](https://github.com/Muhkhan408/CS483-project/blob/main/R4_03_Joshua_Distributed_Execution.md))  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/descion_trees/R4NotebookJoshua/02_Joshua_Decision_Tree_Serverless.ipynb).
+- **Pawan:**  — [individual report](https://github.com/Muhkhan408/CS483-project/blob/main/R4_04_Pawan_Classification_Conclusions.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/03_Pawan_Fare_Classification_Serverless.ipynb).
+- **Muhammad:**  — [individual report](https://github.com/Muhkhan408/CS483-project/blob/main/R4_01_Muhammad_Data_Weather_Collaboration.md)  [individual notebook](https://github.com/Muhkhan408/CS483-project/blob/main/04_Muhammad_Weather_Comparison_Serverless.ipynb).
+
+- **Combined Notebook** refrence this for all final finding - [Combined Notebook](https://github.com/Muhkhan408/CS483-project/blob/main/FareWise_Requirement4_MASTER_Serverless.ipynb)
+  
 ## 1. Research question and methodology
 
 Our project proposal asks:
