@@ -64,6 +64,6 @@ Weather did **not** meaningfully improve the linear model: RMSE increased by rou
 
 **Code and collaboration records:** [GitHub repository](https://github.com/Muhkhan408/CS483-project) · [Commit history](https://github.com/Muhkhan408/CS483-project/commits/main) · [Pull-request history](https://github.com/Muhkhan408/CS483-project/pulls?q=is%3Apr+state%3Aclosed) · [Contributor history](https://github.com/Muhkhan408/CS483-project/graphs/contributors) · [Jira Kanban board](https://uic-team-teotrn2i.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none)
 
-![Data Minerz Jira Kanban board](../../R4assets/ml/jira_board_requirement4.png)
+![Data Minerz Jira Kanban board](R4assets/ml/jira_board_requirement4.png)
 
 *Figure 16. Data Minerz Jira board on December 1, 2026: 19 Done, 1 In Progress (`SCRUM-21` — final ML report), and 0 To Do.*
